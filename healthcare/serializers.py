@@ -20,3 +20,4 @@ class PatientDoctorMappingSerializer(serializers.ModelSerializer):
         model = PatientDoctorMapping
         fields = ['id', 'patient', 'doctor', 'patient_name', 'doctor_details', 'assigned_by', 'created_at']
         read_only_fields = ['assigned_by']
+        validators = []
