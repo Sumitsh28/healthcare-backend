@@ -1,3 +1,4 @@
+# pyright: reportPrivateImportUsage=false
 import factory
 from django.contrib.auth import get_user_model
 from healthcare.models import Doctor, Patient

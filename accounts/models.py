@@ -24,7 +24,7 @@ class User(AbstractUser):
     USERNAME_FIELD = 'email'
     REQUIRED_FIELDS = ['name']
 
-    objects = UserManager()
+    objects = UserManager() # type: ignore
 
     def __str__(self):
         return self.email

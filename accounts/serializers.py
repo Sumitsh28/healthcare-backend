@@ -11,7 +11,7 @@ class UserRegistrationSerializer(serializers.ModelSerializer):
         fields = ['name', 'email', 'password']
 
     def create(self, validated_data):
-        user = User.objects.create_user(
+        user = User.objects.create_user( # type: ignore
             email=validated_data['email'],
             name=validated_data['name'],
             password=validated_data['password']
